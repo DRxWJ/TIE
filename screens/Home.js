@@ -9,7 +9,7 @@ import {
   Dimensions, 
   SafeAreaView,
   StatusBar
-} from 'react-native';
+} from 'react-native'; 
 import Carousel from 'react-native-reanimated-carousel';
 
 const { width } = Dimensions.get('window');
